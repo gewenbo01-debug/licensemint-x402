@@ -432,7 +432,7 @@ export async function routeRequest(req, res) {
       });
     }
 
-    if (pathname === "/api/license/fixtures" && (req.method === "GET" || req.method === "HEAD")) {
+    if (pathname === "/api/license/fixtures" && (req.method === "GET" || req.method === "POST" || req.method === "HEAD")) {
       const scenario = parsedUrl.searchParams.get("scenario") || "all";
       const sampleFixtures = generateLicenseFixtures({ scenario: "all" });
       return handlePaidX402Route({
