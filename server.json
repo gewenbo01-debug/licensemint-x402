@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/licensemint-x402",
+  "description": "Zero-DB Ed25519 offline license key mint, verifier, fee calculator & 10-rule licensing firewall.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/licensemint-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://licensemint.psyverse.fun/mcp"
+    }
+  ]
+}

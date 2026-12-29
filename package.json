@@ -1,0 +1,31 @@
+{
+  "name": "licensemint-x402",
+  "version": "1.0.0",
+  "description": "Zero-database Ed25519 offline-verifiable license key engine, Gumroad/Keygen fee calculator & 10-rule licensing security firewall via x402 ($0.002 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "licensemint-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "license-keys",
+    "ed25519",
+    "offline-licensing",
+    "keygen-alternative",
+    "gumroad-alternative",
+    "entitlements",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
