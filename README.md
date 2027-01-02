@@ -1,5 +1,7 @@
 # LicenseMint x402
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-licensemint-x402-7d38c762/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-licensemint-x402-7d38c762)
+
 Zero-database Ed25519 offline-verifiable software license key engine, Gumroad/LemonSqueezy/Keygen.sh fee calculator & 10-rule licensing security firewall via Base USDC x402 (`$0.002–$0.003`), Streamable HTTP MCP, and zero-network CLI.
 
 ## Endpoints & Tools
